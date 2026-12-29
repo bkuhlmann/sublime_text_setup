@@ -32,7 +32,7 @@ To install, run:
 ----
 git clone https://github.com/bkuhlmann/sublime_text_setup.git
 cd sublime_text_setup
-git checkout 26.2.0
+git checkout 27.0.0
 ----
 
 == Usage
@@ -314,6 +314,7 @@ the trigger to activate the snippet.
 * Ruby Initable - `ii`
 * Ruby Initialize - `init`
 * Ruby Initialize (body) - `initb`
+* Ruby Initialize (nil) - `initn`
 * Ruby Inspectable (include) - `insi`
 * Ruby Inspectable (require) - `insr`
 * Ruby Instance Assign - `ia`

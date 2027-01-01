@@ -1,0 +1,11 @@
+<snippet>
+  <content>
+<![CDATA[
+fail AbstractMethodError,
+     "`#{self.class}##{__method__} #{method(__method__).parameters}` must be implemented."
+]]>
+  </content>
+  <tabTrigger>faila</tabTrigger>
+  <description>Ruby Fail - Abstract Method Error</description>
+  <scope>source.ruby, source.rails</scope>
+</snippet>
